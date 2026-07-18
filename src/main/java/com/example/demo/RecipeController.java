@@ -46,8 +46,8 @@ public class RecipeController {
         return recipeService.findByIngredientsContaining(ingredients);
     }
     @GetMapping("/prep-time-less-than")
-    public List<Recipe> findAllByPrepTimeLessThanEqual(@RequestParam int prepTimeMinutes){
-        return recipeService.findByPrepTimeLessThanEqual(prepTimeMinutes);
+    public List<Recipe> findAllByPrepTimeMinutesLessThanEqual(@RequestParam int prepTimeMinutes){
+        return recipeService.findByPrepTimeMinutesLessThanEqual(prepTimeMinutes);
     }
     @PostMapping("/{id}/review")
     public Recipe addReview(@PathVariable String id, @RequestBody Review review){

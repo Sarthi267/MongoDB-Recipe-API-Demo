@@ -34,8 +34,8 @@ public class RecipeService {
     public List<Recipe> findByIngredientsContaining(String ingredients){
         return recipeRepository.findByIngredientsContaining(ingredients);
     }
-    public List<Recipe> findByPrepTimeLessThanEqual(int prepTimeMinutes){
-        return recipeRepository.findByPrepTimeLessThanEqual(prepTimeMinutes);
+    public List<Recipe> findByPrepTimeMinutesLessThanEqual(int prepTimeMinutes){
+        return recipeRepository.findByPrepTimeMinutesLessThanEqual(prepTimeMinutes);
     }
     public Recipe updateRecipe(String id, Recipe updatedRecipe) {
         if(!recipeRepository.existsById(id)){
