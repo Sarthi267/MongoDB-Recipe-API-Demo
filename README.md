@@ -39,3 +39,4 @@ POST /recipes/{id}/review
 ### Notes
 
 - The database "recipebox" is created automatically on the first run so there's no manual setup
+- Added swagger-ui dependency so after running go to http://localhost/swagger-ui.html for the generated ui
