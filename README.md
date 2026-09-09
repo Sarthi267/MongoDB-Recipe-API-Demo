@@ -7,7 +7,7 @@ This project allows users to post recipes and sort through them using various fi
 ### Prerequisites 
 
 - MongoDB
-- Java 21 
+- Java 25 
 - Maven
 ***
 ### How to Run
